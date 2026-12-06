@@ -1368,5 +1368,35 @@
     "role": "wardrobe",
     "profile": "",
     "notes": "Hudtestet → 6/10: myk kollaps. Ført inn 17.11.2026 fra DUFT-DNA v3.9; dato og fasevise notater er ikke loggført."
+  },
+  {
+    "id": 148,
+    "score": 6,
+    "name": "Gucci Guilty Absolu de Parfum Pour Homme (2025)",
+    "status": "tested",
+    "owned": false,
+    "role": "wardrobe",
+    "profile": "Amber woody; rom/mandel, chili, appelsinblomst, lær/vanilje (Quentin Bisch)",
+    "notes": "Hudtest 06.12.2026, venstre hånd, ~3 t bæretid → 6/10. Åpning 5: klissete, tung, «ikke god i det hele tatt», noe medisinalt. Tidlig drydown 8: tydelig tre med lett, spiselig sødme; elegant, sofistikert; gir lyst til å lukte igjen. Søt/klissete åpning → tørr tre-base bekrefter sødmearkitektur-regelen. Spiselig sødme på tydelig tre trakk ikke ned her. Ikke kjøpskandidat."
+  },
+  {
+    "id": 149,
+    "score": 5,
+    "name": "Issey Miyake L'Eau d'Issey Pour Homme EDP (2025)",
+    "status": "tested",
+    "owned": false,
+    "role": "wardrobe",
+    "profile": "Woody aquatic; Sichuan-pepper, granbalsam, sedertre",
+    "notes": "Hudtest 06.12.2026, høyre arm, ~3 t → 5/10. Åpning: sitrus og ikke stort mer. Tidlig drydown: litt mer salt, fortsatt tydelig sitrus, noe barnåler. Ren sitrus som bærende idé er et eget DNA han ikke liker (ikke aktiv motvilje); ikke samme spor som kjølig-men-tynn (YSL L'Homme EDP). Ikke kjøpskandidat."
+  },
+  {
+    "id": 150,
+    "score": 6.5,
+    "name": "Issey Miyake L'Eau d'Issey Pour Homme Parfum (versjon ubekreftet)",
+    "status": "tested",
+    "owned": false,
+    "role": "wardrobe",
+    "profile": "Akvatisk/salt; nøyaktig versjon og noteliste ikke bekreftet",
+    "notes": "Hudtest 06.12.2026, høyre hånd, ~3 t → 6,5/10. Åpning: lite sitrus, mer salt, litt emmen («innestengt og tett»). Tidlig drydown: tydelig grønnere, men akseptabel. Ikke kjøpskandidat."
   }
 ]
